@@ -1,0 +1,8 @@
+P:\Games\Banking-Microservices\account-service\src\main\java\com\banking\account\entity\Account.java
+P:\Games\Banking-Microservices\account-service\src\main\java\com\banking\account\dto\AccountDetailsDTO.java
+P:\Games\Banking-Microservices\account-service\src\main\java\com\banking\account\repository\AccountRepository.java
+P:\Games\Banking-Microservices\account-service\src\main\java\com\banking\account\dto\TransactionDTO.java
+P:\Games\Banking-Microservices\account-service\src\main\java\com\banking\account\AccountServiceApplication.java
+P:\Games\Banking-Microservices\account-service\src\main\java\com\banking\account\service\AccountService.java
+P:\Games\Banking-Microservices\account-service\src\main\java\com\banking\account\config\DataInitializer.java
+P:\Games\Banking-Microservices\account-service\src\main\java\com\banking\account\controller\AccountController.java
